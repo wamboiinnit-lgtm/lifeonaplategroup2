@@ -1,0 +1,9 @@
+[build]
+  # The site's pages live inside this folder, not at the repository root.
+  publish = "final life on plate"
+
+# There is no index.html, so send visitors on "/" to the real home page.
+[[redirects]]
+  from = "/"
+  to = "/Life%20on%20a%20plate/life.html"
+  status = 302
